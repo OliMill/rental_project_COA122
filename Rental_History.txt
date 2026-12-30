@@ -1,0 +1,77 @@
+Name,RentalDate,ReturnDate,CustomerID,ToolID
+Belt Sander,2026-01-30,2026-02-11,pgng,26
+Step Ladder,2026-02-08,2026-02-18,efgh,43
+Step Ladder,2026-02-20,2026-03-03,efgh,43
+Chainsaw,2026-03-08,2026-03-16,lbro,19
+Orbital Sander,2026-03-11,2026-03-13,4821,27
+Hedge Trimmer,2026-03-18,2026-03-31,irxb,36
+Hedge Trimmer,2026-03-21,2026-03-30,2222,35
+Hedge Trimmer,2026-04-04,2026-04-07,2222,37
+Chainsaw,2026-04-04,2026-04-15,irxb,17
+Circular Saw,2026-04-06,2026-04-17,4821,12
+Wheelbarrow,2026-04-11,2026-04-25,2222,40
+Angle Grinder,2026-04-17,2026-05-01,fuhy,24
+Angle Grinder,2026-04-19,2026-04-26,pgng,22
+Wheelbarrow,2026-04-22,2026-05-01,irxb,41
+Step Ladder,2026-04-27,2026-05-09,2222,42
+Chainsaw,2026-05-08,2026-05-12,fuhy,19
+Step Ladder,2026-05-13,2026-05-27,2222,43
+Cordless Drill,2026-05-16,2026-05-27,pgng,8
+Cordless Drill,2026-05-18,2026-05-27,3456,9
+Orbital Sander,2026-05-18,2026-05-25,fuhy,29
+Extension Ladder,2026-05-23,2026-05-28,4821,46
+Circular Saw,2026-05-28,2026-06-11,pgng,13
+Hedge Trimmer,2026-05-31,2026-06-08,fuhy,35
+Angle Grinder,2026-06-01,2026-06-03,2222,22
+Cordless Drill,2026-06-01,2026-06-06,3456,6
+Extension Ladder,2026-06-04,2026-06-06,4821,46
+Step Ladder,2026-06-09,2026-06-16,2222,43
+Step Ladder,2026-06-13,2026-06-25,4821,42
+Toolbox,2026-06-14,2026-06-17,fuhy,4
+Step Ladder,2026-06-22,2026-07-06,3456,43
+Chainsaw,2026-06-23,2026-06-27,2222,17
+Pressure Washer,2026-06-30,2026-07-06,jyqf,32
+Hedge Trimmer,2026-07-01,2026-07-02,4821,37
+Wet and Dry Vacuum,2026-07-02,2026-07-03,irxb,53
+Step Ladder,2026-07-04,2026-07-15,2222,44
+Cordless Drill,2026-07-06,2026-07-19,irxb,7
+Circular Saw,2026-07-07,2026-07-14,4821,14
+Paint Sprayer,2026-07-08,2026-07-18,mfie,31
+Step Ladder,2026-07-09,2026-07-10,fuhy,43
+Jigsaw,2026-07-09,2026-07-21,3456,15
+Pressure Washer,2026-07-11,2026-07-17,fuhy,33
+Extension Ladder,2026-07-20,2026-08-02,4821,46
+Pressure Washer,2026-07-20,2026-07-31,2222,33
+Jigsaw,2026-07-21,2026-08-01,fuhy,16
+Paint Sprayer,2026-07-22,2026-07-28,efgh,31
+Hammer Drill,2026-07-25,2026-08-01,abcd,11
+Wet and Dry Vacuum,2026-07-25,2026-08-07,3456,54
+Cordless Drill,2026-07-26,2026-08-06,irxb,9
+Paint Sprayer,2026-08-01,2026-08-06,lbro,31
+Jackhammer,2026-08-03,2026-08-16,efgh,21
+Lawn Mower,2026-08-03,2026-08-10,fuhy,38
+Wallpaper Steamer,2026-08-05,2026-08-17,4821,48
+Hammer Drill,2026-08-06,2026-08-12,1234,11
+Cordless Drill,2026-08-06,2026-08-11,2222,7
+Extension Ladder,2026-08-07,2026-08-12,abcd,46
+Toolbox,2026-08-07,2026-08-17,irxb,1
+Toolbox,2026-08-12,2026-08-14,lbro,5
+Orbital Sander,2026-08-12,2026-08-25,3456,28
+Step Ladder,2026-08-12,2026-08-14,fuhy,44
+Paint Sprayer,2026-08-13,2026-08-15,jyqf,31
+Jackhammer,2026-08-14,2026-08-20,2222,20
+Jigsaw,2026-08-15,2026-08-23,abcd,16
+Chainsaw,2026-08-15,2026-08-27,1234,18
+Hammer Drill,2026-08-16,2026-08-27,pgng,11
+Angle Grinder,2026-08-17,2026-08-28,fuhy,23
+Extension Ladder,2026-08-18,2026-08-22,efgh,45
+Circular Saw,2026-08-19,2026-08-30,lbro,12
+Belt Sander,2026-08-22,2026-08-24,jyqf,26
+Belt Sander,2026-08-25,2026-08-29,irxb,26
+Hammer Drill,2026-08-31,2026-09-14,mfie,11
+Extension Ladder,2026-12-21,,efgh,46
+Angle Grinder,2026-12-21,,1234,24
+Belt Sander,2026-12-23,,irxb,25
+Cordless Drill,2026-12-23,,efgh,9
+Angle Grinder,2026-12-24,,irxb,23
+Toolbox,2026-12-24,,2222,1

@@ -1,0 +1,25 @@
+DIYClass,BookingDate,Time
+Painting & Decorating,2026-11-02,9am-1pm
+Landscape Gardening,2026-11-07,2pm-6pm
+Basic Plumbing,2026-11-12,9am-1pm
+Tiling for Beginners,2026-11-17,2pm-6pm
+Furniture Restoration,2026-11-22,9am-1pm
+Wallpapering,2026-11-27,2pm-6pm
+Woodworking Basics,2026-12-02,9am-1pm
+Fencing and Decking,2026-12-07,2pm-6pm
+Bricklaying,2026-12-12,9am-1pm
+Electrical Safety,2026-12-17,2pm-6pm
+Painting & Decorating,2026-12-22,9am-1pm
+Landscape Gardening,2026-12-27,2pm-6pm
+Basic Plumbing,2027-01-01,9am-1pm
+Tiling for Beginners,2027-01-06,2pm-6pm
+Furniture Restoration,2027-01-11,9am-1pm
+Wallpapering,2027-01-16,2pm-6pm
+Woodworking Basics,2027-01-21,9am-1pm
+Fencing and Decking,2027-01-26,2pm-6pm
+Bricklaying,2027-01-31,9am-1pm
+Electrical Safety,2027-02-05,2pm-6pm
+Painting & Decorating,2027-02-10,9am-1pm
+Landscape Gardening,2027-02-15,2pm-6pm
+Basic Plumbing,2027-02-20,9am-1pm
+Tiling for Beginners,2027-02-25,2pm-6pm

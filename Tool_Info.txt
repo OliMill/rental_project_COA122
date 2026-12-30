@@ -1,6 +1,55 @@
 ID,Name,Size,PurchasePrice,PurchaseDate
 1,Toolbox,Small,20,2026-08-01
 2,Bulldozer,Large,3000,2026-08-02
-3,Stump Grinder,Medium,1000,2026-08-03 
-
-
+3,Stump Grinder,Medium,1000,2026-08-03
+4,Toolbox,Small,20,2026-04-08
+5,Toolbox,Small,20,2026-04-08
+6,Cordless Drill,Medium,85,2026-05-11
+7,Cordless Drill,Medium,85,2026-05-11
+8,Cordless Drill,Medium,85,2026-05-11
+9,Cordless Drill,Medium,85,2026-05-11
+10,Hammer Drill,Medium,130,2026-07-23
+11,Hammer Drill,Medium,130,2026-07-23
+12,Circular Saw,Medium,110,2026-04-01
+13,Circular Saw,Medium,110,2026-04-01
+14,Circular Saw,Medium,110,2026-04-01
+15,Jigsaw,Small,60,2026-03-24
+16,Jigsaw,Small,60,2026-03-24
+17,Chainsaw,Medium,180,2026-03-01
+18,Chainsaw,Medium,180,2026-03-01
+19,Chainsaw,Medium,180,2026-03-01
+20,Jackhammer,Large,450,2026-06-17
+21,Jackhammer,Large,450,2026-06-17
+22,Angle Grinder,Medium,70,2026-04-13
+23,Angle Grinder,Medium,70,2026-04-13
+24,Angle Grinder,Medium,70,2026-04-13
+25,Belt Sander,Medium,95,2026-01-23
+26,Belt Sander,Medium,95,2026-01-23
+27,Orbital Sander,Small,55,2026-03-08
+28,Orbital Sander,Small,55,2026-03-08
+29,Orbital Sander,Small,55,2026-03-08
+30,Paint Sprayer,Medium,120,2026-07-05
+31,Paint Sprayer,Medium,120,2026-07-05
+32,Pressure Washer,Large,250,2026-06-23
+33,Pressure Washer,Large,250,2026-06-23
+34,Pressure Washer,Large,250,2026-06-23
+35,Hedge Trimmer,Medium,90,2026-03-16
+36,Hedge Trimmer,Medium,90,2026-03-16
+37,Hedge Trimmer,Medium,90,2026-03-16
+38,Lawn Mower,Large,220,2026-01-17
+39,Lawn Mower,Large,220,2026-01-17
+40,Wheelbarrow,Large,65,2026-02-18
+41,Wheelbarrow,Large,65,2026-02-18
+42,Step Ladder,Medium,75,2026-02-02
+43,Step Ladder,Medium,75,2026-02-02
+44,Step Ladder,Medium,75,2026-02-02
+45,Extension Ladder,Large,140,2026-05-19
+46,Extension Ladder,Large,140,2026-05-19
+47,Wallpaper Steamer,Medium,60,2026-06-19
+48,Wallpaper Steamer,Medium,60,2026-06-19
+49,Tile Cutter,Large,160,2026-04-17
+50,Tile Cutter,Large,160,2026-04-17
+51,Cement Mixer,Large,320,2026-03-27
+52,Cement Mixer,Large,320,2026-03-27
+53,Wet and Dry Vacuum,Medium,100,2026-06-27
+54,Wet and Dry Vacuum,Medium,100,2026-06-27
